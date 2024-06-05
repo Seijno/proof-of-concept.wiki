@@ -8,3 +8,6 @@ Wij zijn als groepje naar de locatie gegaan waar we een afspraak hadden met Robe
 Als nieuwe start in dit project zijn ik en de andere van de groep begonnen aan de analyseer fase. Ik ben begonnen met de briefing (die we hadden gekregen van Robert) in de wiki gezet, daarna heb ik samen met de groep de debriefing gemaakt en opgestuurd. Na de debriefing hebben we een planning gemaakt in het project board en hebben we daarna enkele mappen gemaakt (Sitemap, Mindmap). Als laatst hebben we op school de basis code alvast klaar gelegd zodat we kunnen beginnen zodra de API klaar staat.
 
 Zelf ben ik thuis begonnen aan bedenken voor ideeën en heb ik alvast enkele schetsen gemaakt. 
+
+## 05-06-2024 DB bedenken en wireframe
+Grootse deel van de dag was overleggen, overleggen over de manier hoe de site zou runnen, hoeveel pagina's het nodig heeft en hoe de DB eruit moest zien. Later op de dag is de DB ontvangen en hebben we een deel kunnen instellen, helaas van de DB nog niet helemaal goed ingesteld en moeten we dit dus op een later moment afmaken. Zelf heb ik nog kunnen werken aan de telefoon wireframe en thuis de desktop.
