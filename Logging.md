@@ -11,3 +11,6 @@ Zelf ben ik thuis begonnen aan bedenken voor ideeën en heb ik alvast enkele sch
 
 ## 05-06-2024 DB bedenken en wireframe
 Grootse deel van de dag was overleggen, overleggen over de manier hoe de site zou runnen, hoeveel pagina's het nodig heeft en hoe de DB eruit moest zien. Later op de dag is de DB ontvangen en hebben we een deel kunnen instellen, helaas van de DB nog niet helemaal goed ingesteld en moeten we dit dus op een later moment afmaken. Zelf heb ik nog kunnen werken aan de telefoon wireframe en thuis de desktop.
+
+## 06/7-06-2024
+In deze 2 dagen heb ik een begin gemaakt aan de code en geprobeerd data te GETen, niet alles lukt maar ik maak stappen, verder heb ik de wireframe gemaakt van alle devices.
