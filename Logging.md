@@ -1,16 +1,26 @@
 # Logging
 Hier gaat mijn progressie staan die ik maak tijdens het werken aan dit project.
 
-## 03-06-2024 Kennis making 
+## week 1
+
+### 03-06-2024 Kennis making 
 Wij zijn als groepje naar de locatie gegaan waar we een afspraak hadden met Robert. Hier kregen we de briefing van de opdracht, daarna ben ik met een volle kop naar huis gegaan.
 
-## 04-06-2024 Analyseren, Ontwerpen en opstart code
+### 04-06-2024 Analyseren, Ontwerpen en opstart code
 Als nieuwe start in dit project zijn ik en de andere van de groep begonnen aan de analyseer fase. Ik ben begonnen met de briefing (die we hadden gekregen van Robert) in de wiki gezet, daarna heb ik samen met de groep de debriefing gemaakt en opgestuurd. Na de debriefing hebben we een planning gemaakt in het project board en hebben we daarna enkele mappen gemaakt (Sitemap, Mindmap). Als laatst hebben we op school de basis code alvast klaar gelegd zodat we kunnen beginnen zodra de API klaar staat.
 
 Zelf ben ik thuis begonnen aan bedenken voor ideeën en heb ik alvast enkele schetsen gemaakt. 
 
-## 05-06-2024 DB bedenken en wireframe
+### 05-06-2024 DB bedenken en wireframe
 Grootse deel van de dag was overleggen, overleggen over de manier hoe de site zou runnen, hoeveel pagina's het nodig heeft en hoe de DB eruit moest zien. Later op de dag is de DB ontvangen en hebben we een deel kunnen instellen, helaas van de DB nog niet helemaal goed ingesteld en moeten we dit dus op een later moment afmaken. Zelf heb ik nog kunnen werken aan de telefoon wireframe en thuis de desktop.
 
-## 06/7-06-2024
-In deze 2 dagen heb ik een begin gemaakt aan de code en geprobeerd data te GETen, niet alles lukt maar ik maak stappen, verder heb ik de wireframe gemaakt van alle devices.
+### 06/7-06-2024
+In deze 2 dagen heb ik een begin gemaakt aan de code en geprobeerd data te GETen, niet alles lukt maar ik maak stappen, verder heb ik de wireframe gemaakt van alle devices. Wel heb ik uiteindelijk het opstarten met code gehaald en zo dus ook het verwachte doel van week 1.
+
+## week 2
+
+### 10-06-2024
+Om te beginnen met week 2 ben ik gelijk begonnen met coderen, snel kwam ik met problemen aan die ik niet wist te fixen en ben ik er omheen gaan werken voor nu.
+
+### 11-06-2024 
+Gelukkig had ik vandaag veel de kans om hulp te vragen aan docent. Zo heb ik nu een goed gestructureerde pagina structuur met maar 1 categorie pagina i.p.v voor elke categorie en sub categorie een apparte pagina.
