@@ -30,3 +30,17 @@ Vandaag gingen ik weer samen met Lesley kijken of we mekaar konden helpen, zo vr
 
 ### 13-06
 Vandaag hadden wij een sprint review met onze opdrachtgever hierbij gaf hij mij feedback over waar ik vast liep na een vraag gesteld te hebben erover en kan ik met die informatie morgen met de docenten hopelijk het probleem verhelpen, verder heb ik vandaag gewerkt aan de gedragsindicators.
+
+## 14-06 
+Het probleem met de subcategorie is eindelijk opgelost, de fout lag in dat ik de fatch deed naar een url die nog niet compleet was, zo heb ik het opgelost:
+``` JS
+app.get('/categorie/:id', async function(request, response) {
+    fetchJson (`${subcategorie}${request.params.id}`).then((subcategorieData) => {
+        response.render('categorie', {
+            subcategorieItems: subcategorieData.data,
+            // promptItems: promptData.data
+        });
+    })
+  });
+```
+Ook ben ik begonnen aan een error page, deze moet nog werken daarintegen.
