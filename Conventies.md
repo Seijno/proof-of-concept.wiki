@@ -99,3 +99,6 @@ Later de media queries voor de andere devices.
     }
 }
 ``` 
+
+## (P)rogressive (E)nhancement
+Site werkt volledig zonder client JS, enkel extra dingen worden gedaan via client js
