@@ -1,0 +1,97 @@
+# Conventies
+Regels aan waar ik zelf aan houd tijdens het werken aan dit project.
+* Code is in het engels. (dit is ook weergeven in de head area)
+```HTML
+<html lang="en">
+```
+```CSS
+/* form/prompt styling */
+.promptForm{
+    width: 70vw;
+    margin: 0 auto;
+}
+.formSubmit{
+    width: 60vw;
+    height: 2rem;
+    border-radius: 15px;
+    border: 1px solid var(--color-support);
+    background: var(--color-accent);
+    color: var(--color-nav-text);
+}
+```
+* 4 spaties / 1 tab voor huidige laptop.
+```HTML
+<main class="wrapper">
+    <% items.forEach(item => {%>
+        <label for="<%- item.name %>">
+	    <a href="categorie/<%- item.id %>">
+	        <div class="choiceMenu menuItem<%- item.id %>">
+	            <p class="btnBorder"><%= item.name %></p>
+	        </div>
+	    </a>
+	    <div class="loadHider">.</div>
+        </label>
+    <%}); %>
+</main>
+```
+
+* Commentaar, zodat het duidelijk is wat er gebeurd.
+
+```JS
+    //loading prompt page with subcategorie id
+app.get('/prompt/:id', async function(request, response) {
+    fetchJson (`${prompt}${request.params.id}`).then((promptData) => {
+        response.render('prompt', {
+            promptItem: promptData.data
+        });
+    })
+});
+```
+* Mobile first, later de media queries voor de andere devices.
+
+```CSS
+ /* desktop query */
+@media (min-width: 1212px){
+
+    .choiceMenu{
+        display: inline-block;
+        height: 60vh;
+        width: 30vw;
+        margin-left: 0;
+    }
+    .btnBorder{
+        margin-top: 50%;
+    }
+    .wrapper{
+        display: flex;
+        justify-content: space-evenly;
+    }
+    .progress-container {
+        display: none;
+    }
+}
+
+/* tablet query */
+@media (min-width: 800px){
+    .logoName{
+        color: var(--color-nav-text);
+        margin-bottom: 3rem;
+        margin-left: 0.5rem;
+        margin-right: 2rem;
+        display: inline-block;
+        vertical-align: middle;
+        /* height: 1.5rem; */
+        width: 5rem;
+        text-align: center;
+        line-height: 1.5rem;
+    }
+}
+/* a little adjustment for a breaking point */
+@media (max-width: 1212px){
+    .choiceMenu{
+        height: 30vh;
+        width: 70vw;
+        max-width: 50rem;
+    }
+}
+``` 
