@@ -1,6 +1,8 @@
 # Conventies
 Regels aan waar ik zelf aan houd tijdens het werken aan dit project.
-* Code is in het engels. (dit is ook weergeven in de head area)
+## Code is in het engels. 
+(dit is ook weergeven in de head area)
+
 ```HTML
 <html lang="en">
 ```
@@ -19,7 +21,7 @@ Regels aan waar ik zelf aan houd tijdens het werken aan dit project.
     color: var(--color-nav-text);
 }
 ```
-* 4 spaties / 1 tab voor huidige laptop.
+## 4 spaties  (1 tab voor huidige laptop.)
 ```HTML
 <main class="wrapper">
     <% items.forEach(item => {%>
@@ -35,7 +37,8 @@ Regels aan waar ik zelf aan houd tijdens het werken aan dit project.
 </main>
 ```
 
-* Commentaar, zodat het duidelijk is wat er gebeurd.
+## Commentaar 
+Zodat het duidelijk is wat er gebeurd.
 
 ```JS
     //loading prompt page with subcategorie id
@@ -47,7 +50,8 @@ app.get('/prompt/:id', async function(request, response) {
     })
 });
 ```
-* Mobile first, later de media queries voor de andere devices.
+## Mobile first 
+Later de media queries voor de andere devices.
 
 ```CSS
  /* desktop query */
