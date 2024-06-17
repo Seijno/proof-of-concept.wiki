@@ -4,7 +4,7 @@ Hier gaat mijn progressie staan die ik maak tijdens het werken aan dit project.
 ## week 1
 
 ### 03-06 Kennis making 
-Wij zijn als groepje naar de locatie gegaan waar we een afspraak hadden met Robert. Hier kregen we de briefing van de opdracht, daarna ben ik met een volle kop naar huis gegaan.
+Wij zijn als groepje naar de locatie gegaan waar we een afspraak hadden met Robert. Hier kregen we de briefing van de opdracht, daarna ben ik met een volle kop naar huis gegaan. Deze dag bestond uit analyseren.
 
 ### 04-06 Analyseren, Ontwerpen en opstart code
 Als nieuwe start in dit project zijn ik en de andere van de groep begonnen aan de analyseer fase. Ik ben begonnen met de briefing (die we hadden gekregen van Robert) in de wiki gezet, daarna heb ik samen met de groep de debriefing gemaakt en opgestuurd. Na de debriefing hebben we een planning gemaakt in het project board en hebben we daarna enkele mappen gemaakt (Sitemap, Mindmap). Als laatst hebben we op school de basis code alvast klaar gelegd zodat we kunnen beginnen zodra de API klaar staat.
@@ -12,10 +12,10 @@ Als nieuwe start in dit project zijn ik en de andere van de groep begonnen aan d
 Zelf ben ik thuis begonnen aan bedenken voor ideeën en heb ik alvast enkele schetsen gemaakt. 
 
 ### 05-06 DB bedenken en wireframe
-Grootse deel van de dag was overleggen, overleggen over de manier hoe de site zou runnen, hoeveel pagina's het nodig heeft en hoe de DB eruit moest zien. Later op de dag is de DB ontvangen en hebben we een deel kunnen instellen, helaas van de DB nog niet helemaal goed ingesteld en moeten we dit dus op een later moment afmaken. Zelf heb ik nog kunnen werken aan de telefoon wireframe en thuis de desktop.
+Grootse deel van de dag was overleggen, overleggen over de manier hoe de site zou runnen, hoeveel pagina's het nodig heeft en hoe de DB eruit moest zien. Later op de dag is de DB ontvangen en hebben we een deel kunnen instellen, helaas van de DB nog niet helemaal goed ingesteld en moeten we dit dus op een later moment afmaken. Zelf heb ik nog kunnen werken aan de telefoon [wireframe](https://github.com/Seijno/proof-of-concept/wiki/2.-Ontwerpen#wireframe) en thuis de desktop.
 
 ### 06/7-06
-In deze 2 dagen heb ik een begin gemaakt aan de code en geprobeerd data te GETen, niet alles lukt maar ik maak stappen, verder heb ik de wireframe gemaakt van alle devices. Wel heb ik uiteindelijk het opstarten met code gehaald en zo dus ook het verwachte doel van week 1.
+In deze 2 dagen heb ik een begin gemaakt aan de code en geprobeerd data te GETen, niet alles lukt maar ik maak stappen, verder heb ik de wireframe gemaakt van alle devices. Wel heb ik uiteindelijk het opstarten met code weten te lukken en zo dus gebouwd en ook het verwachte doel van week 1 gehaald.
 
 ## week 2
 
@@ -43,4 +43,6 @@ app.get('/categorie/:id', async function(request, response) {
     })
   });
 ```
-Ook ben ik begonnen aan een error page, deze moet nog werken daarintegen.
+Ook heb ik de pagina op een server gezet namelijk bij Render, dit helpt voor het integreren.
+
+## week 3
