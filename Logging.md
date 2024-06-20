@@ -46,3 +46,33 @@ app.get('/categorie/:id', async function(request, response) {
 Ook heb ik de pagina op een server gezet namelijk bij Render, dit helpt voor het integreren.
 
 ## week 3
+
+### 17-06
+Vandaag heb ik aandacht besteed aan de README verder heb ik ook nog een beetje kunnen bouwen en ben ik begonnen aan de prompt pagina.
+
+### 18-06
+Vandaag ben ik verder gegaan met de bewijslast verzamelen en de gedrags indicators in te vullen.
+
+### 19-06
+Vandaag heb ik de prompt pagina en post kunnen maken en heb ik de laatste dingen aan mijn code kunnen doen voor de eindpresentatie van morgen 
+(waarschijnlijk zie ik morgen weer nieuwe issues)
+Interessante code:
+```JS
+app.get('/result', async function(request, response) {
+    response.render('result', {result})
+});
+
+    // data post
+app.post('/result', function(req, res) {
+    const textData = req.body.textData,
+    textData2 = req.body.textData2,
+    fileData = req.body.fileData,
+    numberData = req.body.numberData,
+    dateData = req.body.dateData;
+    result.push(textData, fileData, dateData, textData2, numberData);
+    res.redirect(301, '/result');
+    console.log(result);
+  });
+```
+### 20-06
+Vandaag had ik de eind presentatie en ben ik zeer tevreden met de reactie op mijn werk, hij heeft mij nog tips gegeven over fetchJson en heeft hij mij inspiratie gegeven met een coole developer: [Temani Afif](https://css-articles.com/) over hoe je goede achtergronden maakt.
