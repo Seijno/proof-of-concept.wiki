@@ -124,3 +124,12 @@ Layout-shift voorkom ik door een vaste minimum ruimte te geven aan de content it
     background: var(--color-support);
 }
 ```
+## Client-side pleasurable
+Om meer pleasurable in mijn project te stoppen heb ik 2 animaties toegevoegd:
+
+### Upcoming items with delay
+
+![image](https://github.com/Seijno/proof-of-concept/assets/104066080/851c520e-abe5-4846-8e3f-9591e916873e)
+
+Hoe ik dit heb gedaan staat in het [https://github.com/Seijno/proof-of-concept/wiki/3.-Bouwen#delayed-upcoming](bouwen)
+### Progress bar
