@@ -101,4 +101,26 @@ Later de media queries voor de andere devices.
 ``` 
 
 ## (P)rogressive (E)nhancement
-Site werkt volledig zonder client JS, enkel extra dingen worden gedaan via client js
+Site werkt volledig zonder client JS, enkel extra dingen worden gedaan via client js.
+Site is functioneel met Node Express.js
+
+## Layout-Shift
+Layout-shift voorkom ik door een vaste minimum ruimte te geven aan de content items, hierdoor voorkom je dat tijdens het laden er misclicks kunnen geburen:
+```CSS
+.choiceMenu{
+    display: flex;
+    align-items: center;
+    height: 12rem;
+    width: 80vw;
+    min-width: 250px;
+    min-height: 250px;
+    scale: 1;
+    margin: 0 auto;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    transition: 1s ;
+    opacity: 0;
+    animation: fadeIn 1.5s forwards;
+    background: var(--color-support);
+}
+```
